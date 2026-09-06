@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.venv_legacy_check/
+.ipynb_checkpoints/
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+.DS_Store
+Thumbs.db

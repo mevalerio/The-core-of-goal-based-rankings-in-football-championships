@@ -1,0 +1,36 @@
+R^2 selection-criterion diagnostics (reviewer comments 1, 3, 6)
+================================================================
+
+ZML matches or exceeds UL's raw R^2 in 5 of 94 seasons (points ranking).
+Max |R^2_ZML - R^2_UL| in those seasons: 2.58e-07
+
+Best-fitting law selection changes in 4 of 282 season/ranking-variable
+combinations when comparing the two-tier fallback procedure's selection against what the
+original single-start procedure alone would have selected (using only the laws it converged on
+that season).
+Detail (year, ranking variable, old best law -> new best law):
+  1968 goals_against: EL -> UL
+  1972 points: EL -> UL
+  1975 points: EL -> UL
+  1987 goals_against: EL -> UL
+
+For the points ranking, selecting the best law by adjusted R^2 instead of raw R^2 changes the
+selection in 17 of 94 seasons.
+Detail (year, raw-R^2 best law -> adjusted-R^2 best law):
+  1939: UL -> ZML
+  1940: UL -> ZML
+  1942: UL -> EL
+  1943: UL -> ZML
+  1953: UL -> ZML
+  1954: UL -> ZML
+  1958: UL -> ZML
+  1964: UL -> ZML
+  1969: UL -> EL
+  1971: UL -> ZML
+  1973: UL -> EL
+  1977: UL -> ZML
+  1978: UL -> ZML
+  1982: UL -> ZML
+  2001: UL -> ZML
+  2005: UL -> ZML
+  2021: UL -> EL
